@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our first React page</title>
+    <script src="https://unpkg.com/react@16/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@16/umd/react-dom.development.js"></script>
+</head>
+<body>
+    <div id="content"></div>
+    <script>
+        const element = React.createElement(
+            'div', 
+            {title: 'Outer div'},
+            React.createElement('h1', null, 'Hello World')
+        )
+    ReactDOM.render(element, document.getElementById('content'))
+
+        /*ReactDOM.render( //render it into the real DOM
+        React.createElement( //basically a js object that represents what's shown on screen, can be nested collection of elements, only virtual DOM
+            'div', //create a new element called div
+            {title: 'Outer div',}, //title element set to 'outer div'
+            'Hello World!' //have content 'hello world' added to it
+        ),
+        document.getElementById('content')
+    )*/
+    </script>
+</body>
+</html>
